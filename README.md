@@ -4,6 +4,8 @@ LawGPT Pakistan Pro is an AI-powered Urdu legal assistant designed specifically 
 
 Built with Streamlit, it offers a professional chat interface, session management, and persistent chat history using SQLite.
 
+![Project Image](Lawgpt.jpeg)
+
 # Features
 
 ✅ Pure Urdu legal responses
